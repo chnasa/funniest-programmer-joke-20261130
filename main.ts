@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "My pull request got approved in four minutes, which is how I knew nobody read it and production would.";
+  "My pull request got approved in four minutes — nobody read it, and production will notice first.";
 
 // The grader mounts its output dir at /output and names it in
 // MAKEFUN_OUTPUT_DIR (the harness's own pattern); default to /output outside it.
